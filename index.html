@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Isabela Flores · portfólio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Poppins:ital,wght@0,400;0,600;1,400&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F2F5F1;--ink:#3A413C;--rosa:#E8506A;--rosa2:#F2A0AE;--musgo:#46521F;--gelo:#F2F5F1;--line:#3A413C;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2B312D;--ink:#F2F5F1;--line:#F2F5F1;--musgo:#586828}}
+:root[data-theme="dark"]{--bg:#2B312D;--ink:#F2F5F1;--line:#F2F5F1;--musgo:#586828}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 84px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Poppins,system-ui,sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+a{color:inherit}:focus-visible{outline:3px solid var(--rosa);outline-offset:2px}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1rem;padding:1rem clamp(1rem,4vw,2.5rem)}
+.me{font:400 1.8rem/1 "Bebas Neue",Impact,sans-serif;text-decoration:none;justify-self:start}
+nav{display:flex;gap:clamp(.8rem,3vw,2rem);font:500 .8rem Unbounded,sans-serif}
+nav a{text-decoration:none}nav a:hover,nav a[aria-current]{text-decoration:underline;text-decoration-color:var(--rosa);text-decoration-thickness:3px}
+.lang{display:flex;border:2px solid var(--line);justify-self:end}
+.lang button{font:500 .7rem Unbounded,sans-serif;background:none;color:inherit;border:0;padding:.35rem .6rem;cursor:pointer}
+.lang button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+@media (max-width:700px){header{grid-template-columns:1fr auto}nav{grid-column:1/-1;order:3;justify-content:center}}
+.stk{display:grid;place-items:center;font:500 .6rem Unbounded,sans-serif;color:var(--gelo);pointer-events:none}
+.fx{position:fixed;z-index:2;transition:opacity .15s}.ab{position:absolute}
+.s1{width:130px;height:130px;border-radius:50%;background:var(--rosa);left:-40px;top:22%;transform:rotate(-12deg)}
+.s2{width:110px;height:140px;background:var(--musgo);right:-30px;top:18%;border-radius:60px 60px 0 0;transform:rotate(10deg)}
+.s3{width:100px;height:100px;background:var(--rosa2);color:var(--ink);right:1vw;bottom:10%;transform:rotate(18deg);clip-path:polygon(50% 0,61% 35%,98% 35%,68% 57%,79% 91%,50% 70%,21% 91%,32% 57%,2% 35%,39% 35%)}
+.s4{width:90px;height:90px;border-radius:50%;background:var(--musgo);left:1vw;bottom:8%}
+.s5{width:120px;height:60px;background:var(--rosa);left:-30px;bottom:34%;transform:rotate(-24deg);border-radius:30px}
+.s6{width:80px;height:80px;background:var(--musgo);right:-20px;bottom:36%;transform:rotate(30deg)}
+@media (max-width:700px){.s4,.s5,.s6{display:none}.s1{width:70px;height:70px;left:-26px}.s2{width:60px;height:78px;right:-22px}.s3{width:58px;height:58px;right:2vw}}
+.tag{display:inline-block;background:var(--ink);color:var(--bg);font:500 .72rem Unbounded,sans-serif;padding:.3rem .7rem;white-space:nowrap}
+.hero{padding:200px clamp(2.75rem,11vw,9rem);text-align:left;display:flex;flex-direction:column}
+.hero h1{font:400 max(4rem,15vw)/.85 "Bebas Neue",Impact,sans-serif;margin:0;display:flex;flex-direction:column;isolation:isolate}
+.n1,.n2{position:relative}.n1{align-self:flex-start}.n2{align-self:flex-end;margin-top:max(.5rem,3vw)}
+.hd{position:absolute;z-index:-1;width:.6em;height:.75em;pointer-events:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 120'%3E%3Ccircle cx='50' cy='38' r='28' fill='%23F2A0AE'/%3E%3Cpath d='M8 120c0-34 18-48 42-48s42 14 42 48z' fill='%23F2A0AE'/%3E%3C/svg%3E") center/contain no-repeat}
+.hd1{left:30%;top:78%;transform:rotate(-8deg)}.hd2{left:30%;top:-62%;transform:rotate(7deg)}
+@media (max-width:700px){.hd{width:.5em;height:.62em}}
+.row{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;flex-wrap:wrap;margin-top:clamp(1.5rem,5vh,3rem)}
+.lead{max-width:30ch;font-size:clamp(.95rem,1.6vw,1.1rem);margin:0}.row .tag{margin-left:auto}
+.mq{overflow:hidden;background:var(--rosa);color:var(--gelo);position:relative;z-index:1}
+.mq div{display:flex;width:max-content;animation:run 28s linear infinite}.mq:hover div{animation-play-state:paused}
+.mq span{font:400 clamp(1.6rem,4vw,2.4rem)/1 "Bebas Neue",Impact,sans-serif;padding:.55rem 1.2rem;white-space:nowrap}
+@keyframes run{to{transform:translateX(-50%)}}
+.intro{text-align:center;padding:100px clamp(2.75rem,11vw,9rem)}
+.intro p{max-width:30ch;margin:0 auto;font:600 clamp(1rem,2.3vw,1.65rem)/1.3 Poppins,system-ui,sans-serif}
+.sec{padding:0 clamp(1rem,4vw,2.5rem)}.wk{position:relative;z-index:3}
+h2{font:400 clamp(2.4rem,6vw,3.6rem)/1 "Bebas Neue",Impact,sans-serif;margin:0 0 2.5rem}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:100px 4rem}
+@media (max-width:900px){.grid{grid-template-columns:1fr}}
+.card{display:block;color:inherit;text-decoration:none}.card[hidden]{display:none}
+.fw{position:relative;margin-top:14px}
+.folder{position:relative;z-index:1;aspect-ratio:4/3;padding:1.4rem;display:flex;align-items:flex-end;border-radius:0 6px 6px 6px}
+.folder::before{content:"";position:absolute;left:0;top:-14px;width:42%;height:16px;background:inherit;border-radius:6px 6px 0 0}
+.folder b{font:400 clamp(1.6rem,3vw,2.2rem)/1 "Bebas Neue",Impact,sans-serif;color:var(--gelo)}
+.m{background:var(--musgo)}.r{background:var(--rosa)}.a{background:var(--rosa2)}.a b{color:var(--ink)}
+.folder[style]{background-size:cover;background-position:center}.folder[style] b{display:none}.folder[style]::before{background-image:none}img.tile{display:block;width:100%;height:auto}
+.pk{position:absolute;z-index:0;left:10%;right:10%;top:6%;height:80%;border-radius:6px;background:var(--rosa2)}.p2{background:var(--musgo)}.p3{background:var(--rosa)}
+@media (hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){.folder,.pk{transition:transform .25s}
+.card:hover .folder{transform:rotate(-2deg) translateY(-4px)}.card:hover .p1{transform:translate(-14%,-22%) rotate(-9deg)}.card:hover .p2{transform:translate(0,-30%) rotate(1deg)}.card:hover .p3{transform:translate(14%,-22%) rotate(9deg)}}
+.meta{display:flex;justify-content:space-between;gap:.5rem;align-items:center;margin-top:1rem;font:500 .75rem Unbounded,sans-serif}
+.meta i{font-style:normal;border:2px solid var(--line);padding:.15rem .5rem;white-space:nowrap}
+.more{margin:5rem 0 -1rem;text-align:center}
+.vm{font:500 1.1rem Unbounded,sans-serif;text-decoration:underline;text-decoration-color:var(--rosa);text-decoration-thickness:3px;text-underline-offset:.45em;display:inline-block;padding:1rem 1.5rem}
+.banner{position:relative;overflow:hidden;padding:100px clamp(2.75rem,11vw,9rem)}
+.banner h1,.pb h1{font:400 clamp(3.5rem,12vw,9rem)/.85 "Bebas Neue",Impact,sans-serif;margin:0}
+.sub{max-width:34ch;margin:1.5rem 0 0;font-size:clamp(.95rem,1.6vw,1.1rem)}
+.fl{position:relative;z-index:2;display:flex;flex-wrap:wrap;gap:.6rem;margin-top:2.5rem}
+.fl button{font:500 .75rem Unbounded,sans-serif;background:none;color:inherit;border:2px solid var(--line);padding:.5rem .9rem;cursor:pointer}
+.fl button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.pb{padding:100px clamp(1rem,4vw,2.5rem) 100px}.pb .tag{margin:0 .5rem 60px 0}
+.hi{aspect-ratio:16/9;margin-top:2.5rem;border-radius:16px;display:grid;place-items:center;font:500 .85rem Unbounded,sans-serif;color:var(--gelo)}.hi.a{color:var(--ink)}
+.tx{display:grid;grid-template-columns:1fr 2fr;gap:2rem}.tx h3{font:500 .8rem Unbounded,sans-serif;margin:1.5rem 0 .2rem}.tx p{margin:0;max-width:60ch}
+@media (max-width:800px){.tx{grid-template-columns:1fr}}
+.mas{columns:3 260px;column-gap:1.5rem}.tile{break-inside:avoid;margin-bottom:1.5rem;border-radius:14px;display:grid;place-items:center;font:500 .75rem Unbounded,sans-serif;color:var(--gelo)}.tile.a{color:var(--ink)}
+.logo{display:grid;place-items:center;height:120px;width:min(320px,100%);margin:0 auto;background:var(--rosa2);color:var(--ink);border-radius:14px;font:500 .8rem Unbounded,sans-serif}
+.stub{padding:200px clamp(2.75rem,11vw,9rem) 0}.stub h1{font:400 clamp(3.5rem,12vw,9rem)/.85 "Bebas Neue",Impact,sans-serif;margin:0 0 1.5rem}
+.cork{position:relative;height:70vh;min-height:460px;border-radius:12px;overflow:hidden;background-color:#B88A5B;background-image:radial-gradient(rgba(60,40,20,.35) 1px,transparent 1.4px),radial-gradient(rgba(255,235,200,.28) 1px,transparent 1.4px);background-size:14px 14px,23px 23px;background-position:0 0,7px 9px}
+.cd{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);transform:rotate(var(--r));display:grid;place-items:center;text-align:center;padding:.9rem;border-radius:4px;font:600 .85rem/1.3 Poppins,system-ui,sans-serif;touch-action:none;cursor:grab;user-select:none}
+.cd::before{content:"";position:absolute;top:-6px;left:50%;width:14px;height:14px;border-radius:50%;background:var(--rosa);transform:translateX(-50%)}.cd:nth-child(even)::before{background:var(--musgo)}
+.cd.g{background:#F2F5F1;color:#3A413C}.cd.a{background:#F2A0AE;color:#3A413C}.cd.r{background:#E8506A;color:#F2F5F1}.cd.m{background:#46521F;color:#F2F5F1}
+@media (max-width:700px){.cork{height:auto;min-height:0;display:flex;flex-direction:column;gap:1.2rem;padding:1.2rem}.cd{position:relative;left:auto;top:auto;width:auto;height:auto;min-height:90px;cursor:auto;touch-action:auto}}
+.ab2{display:grid;grid-template-columns:1fr 2fr;gap:2rem}.ab2 p{margin:0 0 1rem;max-width:60ch}
+.foto{aspect-ratio:3/4;border-radius:6px;background:var(--rosa2);color:var(--ink);display:grid;place-items:center;font:500 .8rem Unbounded,sans-serif}
+.tl{list-style:none;margin:0;padding:0;max-width:760px}.tl li{display:grid;grid-template-columns:9rem 1fr;gap:1rem;padding:1rem 0}.tl b{font:500 .8rem Unbounded,sans-serif}.tl span{font-weight:600}.tl p{margin:0}
+.cl{display:flex;flex-wrap:wrap;gap:1rem}.lg{width:140px;height:70px;display:grid;place-items:center;background:var(--rosa2);color:var(--ink);border-radius:6px;font:500 .7rem Unbounded,sans-serif}
+.btn{display:inline-block;font:500 .8rem Unbounded,sans-serif;text-decoration:none;color:var(--bg);background:var(--ink);border:2px solid var(--line);padding:.8rem 1.4rem}.btn:hover{background:var(--musgo);color:var(--gelo)}
+.info{font:500 .75rem Unbounded,sans-serif;margin:2rem 0 0}.cta{display:flex;flex-wrap:wrap;gap:1.5rem;align-items:center;margin-top:2.5rem}
+@media (max-width:800px){.ab2{grid-template-columns:1fr}.tl li{grid-template-columns:1fr;gap:.2rem}}
+.ctc{text-align:center}.mail.big{font-size:clamp(2.6rem,10vw,8rem);display:block;margin:0 auto}.ctc .cta{justify-content:center}
+.rcw{max-width:720px;margin:100px auto 0;text-align:left}.rcw h2{margin-bottom:1.5rem}
+.rc{display:block;width:100%;min-height:240px;padding:1.2rem;border:0;border-radius:6px;background:#fff;color:#3A413C;font:400 1rem/1.5 Poppins,system-ui,sans-serif;resize:vertical;margin-bottom:1.5rem}
+footer{padding:200px clamp(1rem,4vw,2.5rem) 4rem;text-align:center;font:500 .75rem Unbounded,sans-serif}
+.ct{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:1.5rem;margin-bottom:6rem}
+.mail{font:400 clamp(2.4rem,6vw,3.6rem)/1 "Bebas Neue",Impact,sans-serif;text-decoration-color:var(--rosa);text-decoration-thickness:4px;justify-self:start}
+.soc{display:flex;gap:1.75rem;align-items:center;justify-self:end;grid-column:3}.soc a{color:var(--ink);display:block;width:2rem;height:2rem}.soc a.bh{width:3.1rem}.soc a:hover{color:var(--rosa)}.soc svg{width:100%;height:100%}
+@media (max-width:800px){.ct{grid-template-columns:1fr;justify-items:center;gap:2rem}.mail,.soc{justify-self:center;grid-column:auto}}
+</style>
+</head>
+<body>
+<header>
+<a class="me" href="#home">isabela_flores</a>
+<nav aria-label="menu"><a href="#trabalhos" data-k="n2"></a><a href="#sobre" data-k="n3"></a><a href="#contato" data-k="n4"></a></nav>
+<div class="lang" role="group" aria-label="idioma"><button data-l="pt" aria-pressed="true">PT</button><button data-l="en" aria-pressed="false">EN</button></div>
+</header>
+<div id="fxs"></div>
+<main id="app"></main>
+<footer id="rodape">
+<div class="ct"><a class="mail" href="mailto:seu@email.com">seu@email.com</a>
+<div class="soc"><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a><a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="9" width="4" height="12"/><circle cx="5" cy="5" r="2.2"/><path d="M10 9h3.8v1.8c.6-1.1 2-2.1 4-2.1 3.6 0 4.2 2.4 4.2 5.4V21h-4v-5.8c0-1.4 0-3-2-3s-2 1.4-2 2.9V21h-4z"/></svg></a><a href="https://www.behance.net/" target="_blank" rel="noopener" aria-label="Behance" class="bh"><svg viewBox="0 0 40 24" fill="currentColor"><text x="1" y="19" font-family="Poppins,sans-serif" font-weight="700" font-size="22">Bē</text></svg></a></div></div>
+<div>© 2026 isabela_flores</div>
+</footer>
+<script>
+var T={pt:{n2:"trabalhos",n3:"sobre",n4:"contato",av:"disponivel_para_novos_projetos",lead:"Designer gráfica. Impressos e digital para marcas de alimentos e bebidas.",intro:"Os projetos que me movem são os que pedem criatividade: buscar referências em lugares inusitados, porque toda ideia fora da caixa é sempre a mais valiosa.",mq:["designer_gráfica","embalagem","social_media","pdv","identidade_visual","são_paulo_brasil"],more:"ver mais",sub:"Embalagem, social media, PDV e projetos autorais. Clique em uma pasta para abrir.",f:{all:"todos",m:"impresso",r:"social",a:"autoral"},out:"outros_projetos",bio:["Designer gráfica formada pela Anhembi Morumbi, em São Paulo.","Trabalho com embalagem, social media e PDV para marcas de alimentos e bebidas.","Texto provisório: aqui entra a minha história e o que me move."],tl:[["2020 a 2023","Anhembi Morumbi","Graduação em Design Gráfico."],["2021 a 2023","Choque","De estagiária a designer júnior: embalagem, stands, seeding e site."],["3 meses","Spice Design","Embalagens Mesani e Nutri."],["2 anos","Mango","E-commerce, social media, press kit e rebranding."],["hoje","Freelas","Olea, Tropical (Do Bem e Tial) e Glow."]],trj:"trajetória",cli:"clientes",info:"fuso: UTC-3 / idiomas: português e inglês / disponível para novos projetos",ct:"Tem um projeto em mente? Vamos conversar.",rcl:"deixe_um_recado",ph2:"Escreva seu recado aqui...",env:"enviar_por_email",dica:"O botão abre o seu e-mail com o recado já escrito.",d:"desafio",s:"solução",r:"resultado",ph:"Texto provisório: conte aqui, em duas ou três frases.",cl:"logo_cliente",im:"imagem_"},
+en:{n2:"work",n3:"about",n4:"contact",av:"available_for_new_projects",lead:"Graphic designer. Print and digital design for food & beverage brands.",intro:"The projects that move me are the ones that call for creativity: finding references in unexpected places, because every idea outside the box is always the most valuable one.",mq:["graphic_designer","packaging","social_media","pos_design","visual_identity","são_paulo_brazil"],more:"see more",sub:"Packaging, social media, point of sale and personal projects. Click a folder to open it.",f:{all:"all",m:"print",r:"social",a:"personal"},out:"other_projects",bio:["Graphic designer with a degree from Anhembi Morumbi, in São Paulo.","I work on packaging, social media and point of sale for food and beverage brands.","Placeholder text: my story and what drives me goes here."],tl:[["2020 to 2023","Anhembi Morumbi","BA in Graphic Design."],["2021 to 2023","Choque","From intern to junior designer: packaging, booths, seeding and website."],["3 months","Spice Design","Mesani and Nutri packaging."],["2 years","Mango","E-commerce, social media, press kits and rebranding."],["today","Freelance","Olea, Tropical (Do Bem and Tial) and Glow."]],trj:"story",cli:"clients",info:"time zone: UTC-3 / languages: Portuguese and English / available for new projects",ct:"Have a project in mind? Let’s talk.",rcl:"leave_a_message",ph2:"Write your message here...",env:"send_by_email",dica:"The button opens your email app with the message filled in.",d:"challenge",s:"solution",r:"result",ph:"Placeholder text: tell it here, in two or three sentences.",cl:"client_logo",im:"image_"}};
+var P=[
+["olea_embalagens","m",{pt:"embalagem + pdv",en:"packaging + pos"},{pt:"Granola, caixa de presente, rótulo dos molhos e PDV.",en:"Granola, gift box, sauce labels and point of sale."}],
+["dobem_tial_social","r",{pt:"social media",en:"social media"},{pt:"Peças de social para duas marcas de suco do grupo Tropical.",en:"Social content for two juice brands from the Tropical group."}],
+["mango_rebranding","m",{pt:"identidade",en:"identity"},{pt:"Rebranding completo da agência Mango.",en:"Full rebranding of the Mango agency."}],
+["choque_stand_seeding","m",{pt:"stand + seeding",en:"booth + seeding"},{pt:"Stand na Natural Tech 2023, seeding e social media.",en:"Natural Tech 2023 booth, seeding and social media."}],
+["bebias_estampas","a",{pt:"autoral",en:"personal"},{pt:"Estampas e produtos da marca própria de K-pop.",en:"Prints and products for my own K-pop brand."}],
+["guapo_impressos","m",{pt:"impressos",en:"print"},{pt:"Seleção de impressos para a festa Guapo.",en:"Selected print pieces for the Guapo party."}],
+["mango_presskit","r",{pt:"press kit",en:"press kit"},{pt:"Press kits desenvolvidos dentro da Mango.",en:"Press kits made at Mango."}],
+["spice_embalagens","m",{pt:"embalagem",en:"packaging"},{pt:"Embalagens Mesani e Nutri, na Spice Design.",en:"Mesani and Nutri packaging, at Spice Design."}],
+["glow_social","r",{pt:"social media",en:"social media"},{pt:"Social media para a marca Glow.",en:"Social media for the Glow brand."}]];
+var L="pt",view="home",cur=-1,F="all",$=function(s){return document.querySelector(s)};
+function slug(i){return"p-"+P[i][0].replace(/_/g,"-")}
+/* IMAGENS: descomente e preencha um bloco por projeto. Os arquivos ficam na pasta imagens. */
+var IMG={
+/* "olea_embalagens":{capa:"olea-capa.jpg",principal:"olea-principal.jpg",galeria:["olea-01.jpg","olea-02.jpg"]}, */
+};
+function im(id,k){var o=IMG[id];return o&&o[k]?"imagens/"+o[k]:""}
+function stk(c,n){var h="";for(var i=1;i<=n;i++)h+='<div class="stk '+c+' s'+i+'" aria-hidden="true">'+(i<4?"sticker_0"+i:"")+"</div>";return h}
+function mq(){var h="";for(var k=0;k<2;k++)T[L].mq.forEach(function(w){h+="<span>"+w+"</span>"});return'<div class="mq" aria-hidden="true"><div>'+h+h+"</div></div>"}
+function card(i){var p=P[i],c=im(p[0],"capa");return'<a class="card" data-t="'+p[1]+'" href="#'+slug(i)+'"><div class="fw"><i class="pk p1"></i><i class="pk p2"></i><i class="pk p3"></i><div class="folder '+p[1]+'"'+(c?' style="background-image:url('+c+')"':'')+'><b>'+p[0]+'</b></div></div><div class="meta"><span>'+(c?p[0]:"ano_2026")+'</span><i>'+p[2][L]+"</i></div></a>"}
+function cards(a){return a.map(card).join("")}
+function home(){var t=T[L];return'<section class="hero" id="home"><h1 aria-label="Isabela Flores"><span class="n1">Isabela<i class="hd hd1" aria-hidden="true"></i></span><span class="n2">Flores<i class="hd hd2" aria-hidden="true"></i></span></h1><div class="row"><p class="lead">'+t.lead+'</p><span class="tag">'+t.av+"</span></div></section>"+mq()+'<section class="intro"><p>'+t.intro+'</p></section><section class="sec wk" id="hw"><h2>'+t.n2+'</h2><div class="grid">'+cards([0,1,2,3,4,5])+'</div><div class="more"><a class="vm" href="#trabalhos">'+t.more+' <span aria-hidden="true">↓</span></a></div></section><section class="sec" style="padding-top:100px"><div class="cork" id="cork">'+ck(1)+'</div></section>'}
+function trab(){var t=T[L],b="";["all","m","r","a"].forEach(function(k){b+='<button data-f="'+k+'" aria-pressed="'+(F===k)+'" onclick="F=\''+k+"';show()\">"+t.f[k]+"</button>"});
+return'<section class="banner">'+stk("stk ab",4)+"<h1>"+t.n2+'</h1><p class="sub">'+t.sub+'</p><div class="fl" role="group">'+b+'</div></section><section class="sec"><div class="grid">'+cards(P.map(function(_,i){return i}).filter(function(i){return F==="all"||P[i][1]===F}))+"</div></section>"}
+var C=[["6%","8%",170,210,-4,"r","foto_isabela"],["26%","6%",210,120,3,"g",{pt:"Oi, eu sou a Isabela. Designer gráfica em São Paulo.",en:"Hi, I am Isabela. Graphic designer in São Paulo."}],["52%","10%",150,150,-6,"m","colagem_01"],["70%","8%",190,130,5,"a",{pt:"Choque, Spice, Mango e freelas.",en:"Choque, Spice, Mango and freelance."}],["8%","58%",210,110,-3,"g","Olea, Do Bem, Tial, Mango."],["38%","54%",130,130,8,"r","ilustração_01"],["58%","58%",220,120,-4,"g",{pt:"Toda ideia fora da caixa é a mais valiosa.",en:"Every idea outside the box is the most valuable."}],["82%","54%",120,170,6,"m","foto_02"]];
+function tx(v){return typeof v==="string"?v:v[L]}
+var H=[["24%","40%",150,80,-5,"a",{pt:"café, referência e caos criativo",en:"coffee, references and creative chaos"}],["46%","36%",130,90,6,"g",{pt:"sempre colorida",en:"always colorful"}],["72%","38%",160,80,-3,"r","sticker_04"]];
+function ck(h){var c="";C.concat(h?H:[]).forEach(function(k){c+='<div class="cd '+k[5]+'" style="--x:'+k[0]+';--y:'+k[1]+';--w:'+k[2]+'px;--h:'+k[3]+'px;--r:'+k[4]+'deg">'+tx(k[6])+"</div>"});return c}
+function sobre(){var t=T[L],c="",tl="",lg="";
+C.forEach(function(k){c+='<div class="cd '+k[5]+'" style="--x:'+k[0]+';--y:'+k[1]+';--w:'+k[2]+'px;--h:'+k[3]+'px;--r:'+k[4]+'deg">'+tx(k[6])+"</div>"});
+t.tl.forEach(function(r){tl+="<li><b>"+r[0]+"</b><div><span>"+r[1]+"</span><p>"+r[2]+"</p></div></li>"});
+["olea","dobem","tial","mango","choque"].forEach(function(n){lg+='<div class="lg">logo_'+n+"</div>"});
+return'<section class="banner"><h1>'+t.n3+'</h1></section><section class="sec"><div class="cork" id="cork">'+c+'</div></section><section class="sec" style="padding-top:100px"><div class="ab2"><div class="foto">foto_isabela</div><div>'+t.bio.map(function(x){return"<p>"+x+"</p>"}).join("")+'</div></div></section><section class="sec" style="padding-top:100px"><h2>'+t.trj+'</h2><ol class="tl">'+tl+'</ol></section><section class="sec" style="padding-top:100px"><h2>'+t.cli+'</h2><div class="cl">'+lg+'</div></section><section class="sec" style="padding-top:100px"><a class="btn" href="curriculo.pdf" download>baixar_curriculo.pdf</a><p class="info">'+t.info+"</p></section>"}
+function mt(v){return"mailto:seu@email.com?subject="+encodeURIComponent(L==="pt"?"Recado pelo portfólio":"Message from the portfolio")+"&body="+encodeURIComponent(v)}
+function mtu(e){$("#env").href=mt(e.value)}
+function contato(){var t=T[L];return'<section class="banner">'+stk("stk ab",3)+'<h1 style="font-size:clamp(2.4rem,6vw,3.6rem);text-align:center">'+t.n4+'</h1></section><section class="sec ctc"><a class="mail big" href="mailto:seu@email.com">seu@email.com</a><div class="cta">'+$(".soc").outerHTML+'</div><div class="rcw"><h2>'+t.rcl+'</h2><textarea id="rc" class="rc" placeholder="'+t.ph2+'" oninput="mtu(this)"></textarea><a class="btn" id="env" href="'+mt("")+'">'+t.env+'</a><p class="info">'+t.dica+"</p></div></section>"}
+function drag(){var c=$("#cork"),z=10;if(!c)return;c.querySelectorAll(".cd").forEach(function(e){e.onpointerdown=function(ev){if(innerWidth<=700)return;var r=c.getBoundingClientRect(),dx=ev.clientX-r.left-e.offsetLeft,dy=ev.clientY-r.top-e.offsetTop;e.setPointerCapture(ev.pointerId);e.style.zIndex=++z;e.style.cursor="grabbing";
+e.onpointermove=function(m){e.style.left=Math.min(Math.max(m.clientX-r.left-dx,0),r.width-e.offsetWidth)+"px";e.style.top=Math.min(Math.max(m.clientY-r.top-dy,0),r.height-e.offsetHeight)+"px"};
+e.onpointerup=function(){e.onpointermove=null;e.style.cursor=""}}})}
+function proj(i){var p=P[i],t=T[L],pr=im(p[0],"principal"),g=(IMG[p[0]]||{}).galeria,R=[[4,3],[3,4],[1,1],[16,9],[3,4],[4,3],[1,1],[16,9]],C="mra",tl="";
+R.forEach(function(r,k){tl+='<div class="tile '+C[k%3]+'" style="aspect-ratio:'+r[0]+"/"+r[1]+'">'+t.im+"0"+(k+1)+"</div>"});
+if(g&&g.length)tl=g.map(function(f){return'<img class="tile" loading="lazy" alt="" src="imagens/'+f+'">'}).join("");
+return'<section class="pb"><span class="tag">'+p[2][L]+'</span><span class="tag">ano_2026</span><h1>'+p[0]+'</h1><div class="hi '+p[1]+'"'+(pr?' style="background:url('+pr+') center/cover"':"")+'>'+(pr?"":t.im+"principal")+"</div></section>"+mq()+'<section class="sec" style="padding-top:100px"><div class="tx"><h2>'+p[0]+"</h2><div><p>"+p[3][L]+"</p><h3>"+t.d+"</h3><p>"+t.ph+"</p><h3>"+t.s+"</h3><p>"+t.ph+"</p><h3>"+t.r+"</h3><p>"+t.ph+'</p></div></div></section><section class="sec" style="padding-top:100px"><div class="mas">'+tl+'</div></section><section class="sec" style="padding-top:100px"><div class="logo">'+t.cl+'</div></section><section class="sec" style="padding-top:100px"><h2>'+t.out+'</h2><div class="grid">'+cards([1,2,3].map(function(k){return(i+k)%P.length}))+"</div></section>"}
+function show(){var a=$("#app"),t=T[L];a.innerHTML=({home:home,trab:trab,sobre:sobre,contato:contato,proj:function(){return proj(cur)}})[view]();
+$("#fxs").style.display=view==="home"?"":"none";
+document.querySelectorAll("nav a").forEach(function(e){e.textContent=t[e.dataset.k];e.toggleAttribute("aria-current",e.getAttribute("href")==="#"+({trab:"trabalhos",sobre:"sobre",contato:"contato"})[view])});
+sk();drag()}
+function sk(){var w=$("#hw");$("#fxs").style.opacity=(view==="home"&&w&&w.getBoundingClientRect().bottom<innerHeight*.6)?0:1}
+function route(){var h=location.hash.slice(1)||"home";
+
+var v="home",i=-1;
+if(h==="trabalhos")v="trab";else if(h==="sobre")v="sobre";else if(h==="contato")v="contato";else if(h.indexOf("p-")===0){P.forEach(function(p,k){if(slug(k)===h)i=k});if(i>=0)v="proj"}
+view=v;cur=i;show();scrollTo(0,0)}
+document.querySelectorAll("[data-l]").forEach(function(b){b.onclick=function(){L=b.dataset.l;document.documentElement.lang=L==="pt"?"pt-BR":"en";
+document.querySelectorAll("[data-l]").forEach(function(x){x.setAttribute("aria-pressed",x.dataset.l===L)});show()}});
+$("#fxs").innerHTML=stk("stk fx",6);
+addEventListener("scroll",sk,{passive:true});addEventListener("resize",sk);addEventListener("hashchange",route);route();
+</script>
+</body>
+</html>
